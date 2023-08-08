@@ -7,4 +7,9 @@
 -Copiar arquivos
 -Mover arquivos
 
+# 
+
+-Navega entre os arquivos e pastas do Linux
+Exemplo: cd
+- Entre e sai de uma 
 
