@@ -31,7 +31,17 @@ Exemplo: mkdir
 - Cria um novo arquivo, exibe o conteúdo de um único arquivo, exiba o conteúdo de vários arquivos, redireciona o conteúdo de um único arquivo, ect;
 
 ![cat](https://github.com/blackwindow0000/linhas-de-comando-linux/assets/125404090/ff367307-9718-493a-be59-d190fa18deca)
+
 # rmdir
 
+-Remove diretórios
+
 ![images](https://github.com/blackwindow0000/linhas-de-comando-linux/assets/125404090/e8504563-dfc0-42a1-84f2-e4febaf0eb50)
+
+# pwd
+
+-mostra o diretório atual e imprime
+
+
+![pwd-command-line-used-for-output_1_](https://github.com/blackwindow0000/linhas-de-comando-linux/assets/125404090/1bfa9a49-ba10-4322-bb0d-e1ba0a7d2bea)
 
