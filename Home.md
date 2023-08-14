@@ -7,14 +7,18 @@
 -Copiar arquivos
 -Mover arquivos
 
-# cd
+# mkdir
 
 -Cria um diretorio 
 Exemplo: mkdir
 
 
 
-![mkdir](https://www.cyberciti.biz/media/new/faq/2017/08/mkdir-command-outputs.jpg)
+
+![mkdir](https://github.com/blackwindow0000/linhas-de-comando-linux/assets/125404090/8d501c09-663b-4f26-b88b-1b8ff14438c3)
+
+-
+
 #  cat
 
 -
