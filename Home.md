@@ -12,7 +12,7 @@
 -Cria um diretorio 
 Exemplo: mkdir
 
-![artigo-comandos-basicos-do-linux-manipulando-diretorios-18118-mkdir](https://github.com/blackwindow0000/linhas-de-comando-linux/assets/125404090/c5cf9f61-8c6f-4449-a229-8e0fcef70774)
+https://www.cyberciti.biz/media/new/faq/2017/08/mkdir-command-outputs.jpg
 
 
 #  cat
