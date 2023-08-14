@@ -12,9 +12,9 @@
 -Cria um diretorio 
 Exemplo: mkdir
 
-https://www.cyberciti.biz/media/new/faq/2017/08/mkdir-command-outputs.jpg
 
 
+![mkdir](https://www.cyberciti.biz/media/new/faq/2017/08/mkdir-command-outputs.jpg)
 #  cat
 
 -
